@@ -1,5 +1,5 @@
 # A professional automation script to schedule and run system tasks or functions.
-import schedule00
+import schedule
 import time
 import os
 
